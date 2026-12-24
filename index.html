@@ -561,7 +561,7 @@ Fake End:忠不可言的馬卡多再世，困在這黃金王座永生永世
 [[下-&gt;右4]]
 
 [[起點]]</tw-passagedata><tw-passagedata pid="42" name="右5" tags="" position="3450,250" size="100,100">&lt;img src=&quot;1797993784084.jpg&quot; class=&quot;scene-img&quot; alt=&quot;通往最終房間的大門&quot;&gt;
-(if: $TIM &lt;= 30)[
+(if: $TIM &lt;= 49)[
 根本不需要甚麼鑰匙
 玩家想去哪就去哪
 
@@ -583,17 +583,17 @@ tips:超時了，請按重新開始。
 ]</tw-passagedata><tw-passagedata pid="43" name="最終房間" tags="" position="3750,250" size="100,100">(set: $TIM to $TIM + 1)
 (if: $IDE is 1)[
   (if: $GOAL is 0)[
-    (if: $TIM &lt;= 25)[
+    (if: $TIM &lt;= 30)[
       你成功逃離監獄，可喜可賀可喜可賀。但你總感覺自己錯過了什麼......
-    ](else-if: $TIM &lt;= 32)[
+    ](else-if: $TIM &lt;= 40)[
       你被路過的貴族捅死了
     ](else:)[
       監獄被水淹沒了，你淹死了
     ]
   ](else:)[
-    (if: $TIM &lt;= 25)[
+    (if: $TIM &lt;= 30)[
       你成功弄死了史萊姆，發動地鳴，世界上的所有史萊姆也一起消失
-    ](else-if: $TIM &lt;= 32)[
+    ](else-if: $TIM &lt;= 40)[
       史萊姆逃跑了，你失敗了，但你成功脫離監獄
     ](else:)[
       監獄被水淹沒了，你淹死了
@@ -601,17 +601,17 @@ tips:超時了，請按重新開始。
   ]
 ](else-if: $IDE is 2)[
   (if: $GOAL is 0)[
-    (if: $TIM &lt;= 25)[
+    (if: $TIM &lt;= 30)[
       你成功逃離監獄，可喜可賀可喜可賀。但你總感覺自己錯過了什麼......
-    ](else-if: $TIM &lt;= 32)[
+    ](else-if: $TIM &lt;= 40)[
       你被路過的史萊姆吃了
     ](else:)[
       監獄被水淹沒了，你淹死了
     ]
   ](else:)[
-    (if: $TIM &lt;= 25)[
+    (if: $TIM &lt;= 30)[
       你成功弄死抓到了特工，獲得獎勵
-    ](else-if: $TIM &lt;= 32)[
+    ](else-if: $TIM &lt;= 40)[
       特工逃跑了，你失敗了，史萊姆消失了，但你成功脫離監獄
     ](else:)[
       監獄被水淹沒了，你淹死了
@@ -619,17 +619,17 @@ tips:超時了，請按重新開始。
   ]
 ](else:)[
   (if: $GOAL is 0)[
-    (if: $TIM &lt;= 25)[
+    (if: $TIM &lt;= 30)[
       你成功逃離監獄，可喜可賀可喜可賀。但你總感覺自己錯過了什麼......
-    ](else-if: $TIM &lt;= 32)[
+    ](else-if: $TIM &lt;= 40)[
       你被路過的警察抓到了
     ](else:)[
       監獄被水淹沒了，你淹死了
     ]
   ](else:)[
-    (if: $TIM &lt;= 25)[
+    (if: $TIM &lt;= 30)[
       你成功吃掉了貴族，取代他的身分
-    ](else-if: $TIM &lt;= 32)[
+    ](else-if: $TIM &lt;= 40)[
       貴族不見了，你失敗了，但你成功脫離監獄
     ](else:)[
       監獄被水淹沒了，你淹死了
